@@ -8,6 +8,8 @@ El proyecto [Overlooked, The New York Times](https://www.nytimes.com/interactive
 
 Hoy su nombre es imborrable porque sus células no necesitaban a su cuerpo para subsistir. Esta asombrosa cualidad permitió su cultivo y la línea celular HeLa. Y con ello el ingreso de Henrietta Lacks a la historia de la medicina moderna.
 
-En 2019, [Saber Futuro](https://www.saberfuturo.org/) publica [COPIA O MUERTE. Una decisión urgente para nuestra supervivencia](https://www.saberfuturo.org/copiaomuerte), de Paula Espinoza y Giorgio Jackson. El libro abre con la historia de Henrietta Lacks. ¿Podemos aprender algo de esta historia
+En 2019, [Saber Futuro](https://www.saberfuturo.org/) publica _**[COPIA O MUERTE. Una decisión urgente para nuestra supervivencia](https://www.saberfuturo.org/copiaomuerte)**_, de Paula Espinoza y Giorgio Jackson. El libro abre con la historia de Henrietta Lacks. 
 
-Discusión echada. 
+¿Podemos aprender algo de esta historia
+
+**Discusión echada.**
