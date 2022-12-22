@@ -12,4 +12,4 @@ En 2019, [Saber Futuro](https://www.saberfuturo.org/) publica [COPIA O MUERTE. U
 
 ¿Podemos aprender algo de esta historia
 
-Discusión echada.
+**Discusión echada.**
